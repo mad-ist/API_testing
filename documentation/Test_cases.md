@@ -37,13 +37,13 @@
 - **Method:** GET
 - **Endpoint:** `/posts/9999`
 - **Objective:** Verify the API response for a post ID that does not exist.
-- **Expected status:** 200 OK with an empty JSON object.
+- **Expected status:** 404 NOT FOUND with an empty JSON object.
 
 **Validations:**
-1. Response status is 200.
+1. Response status is 404.
 2. Response body is an empty object.
 
-**Observation:** JSONPlaceholder returns an empty object with HTTP 200 for this request rather than a 404 response.
+**Observation:** JSONPlaceholder returns an empty object with HTTP 404 for this request rather than a 200 response.
 
 ## TC04 – Create Post
 
