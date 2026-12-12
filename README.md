@@ -27,7 +27,7 @@ JSONPlaceholder is a free fake REST API intended for testing and prototyping.
 |---|---|---|---|
 | TC01 | Retrieve all posts | GET | 200 OK; response is a non-empty array |
 | TC02 | Retrieve a single post | GET | 200 OK; expected post fields are present |
-| TC03 | Retrieve an invalid post ID | GET | 200 OK; response is an empty object |
+| TC03 | Retrieve an invalid post ID | GET | 404 NOT FOUND; response is an empty object |
 | TC04 | Create a post | POST | 201 Created; response contains submitted data and an ID |
 | TC05 | Update a post | PUT | 200 OK; response contains updated post data |
 | TC06 | Delete a post | DELETE | 200 OK; response is an empty object |
